@@ -1,0 +1,13 @@
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# MetaTrader compiled output (keep only source .mq5)
+*.ex5
+*.log
+
+# Editor / IDE
+*.bak
+*.tmp
+Thumbs.db
